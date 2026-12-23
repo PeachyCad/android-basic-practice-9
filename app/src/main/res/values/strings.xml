@@ -6,6 +6,7 @@
     <string name="task3_title">Задание 3: ViewModel и состояние</string>
     <string name="welcome_text">Добро пожаловать!</string>
     <string name="click_me">Нажми меня</string>
+    <string name="button_clicked">Кнопка нажата!</string>
     <string name="counter">Счетчик: %d</string>
     <string name="name_hint">Введите имя</string>
     <string name="email_hint">Введите email</string>
