@@ -7,6 +7,12 @@
     <string name="welcome_text">Добро пожаловать!</string>
     <string name="click_me">Нажми меня</string>
     <string name="button_clicked">Кнопка нажата!</string>
+    <plurals name="button_clicks">
+        <item quantity="one">Кнопка нажата %d раз!</item>
+        <item quantity="few">Кнопка нажата %d раза!</item>
+        <item quantity="many">Кнопка нажата %d раз!</item>
+        <item quantity="other">Кнопка нажата %d раза!</item>
+    </plurals>
     <string name="counter">Счетчик: %d</string>
     <string name="name_hint">Введите имя</string>
     <string name="email_hint">Введите email</string>
